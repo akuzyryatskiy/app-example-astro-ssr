@@ -8,9 +8,10 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "postbuild": "node scripts/wrap-server-entry.mjs",
     "preview": "astro preview",
     "astro": "astro",
-    "start": "node ./dist/server/entry.mjs"
+    "start": "HOST=0.0.0.0 PORT=8000 node ./dist/server/entry.mjs"
   },
   "dependencies": {
     "astro": "^6.3.6",
